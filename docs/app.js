@@ -526,7 +526,7 @@
     const slice = 360 / segments.length;
     const stops = segments
       .map((value, index) => {
-        const color = value ? (index % 2 ? '#2f7d55' : '#1f5c3e') : index % 2 ? '#141c19' : '#0d1411';
+        const color = value ? (index % 2 ? '#2e6bff' : '#2453c9') : index % 2 ? '#1a2334' : '#131a27';
         return `${color} ${index * slice}deg ${(index + 1) * slice}deg`;
       })
       .join(', ');
@@ -972,8 +972,8 @@
       if (tg) {
         tg.ready();
         tg.expand();
-        if (tg.setHeaderColor) tg.setHeaderColor('#07110d');
-        if (tg.setBackgroundColor) tg.setBackgroundColor('#07110d');
+        if (tg.setHeaderColor) tg.setHeaderColor('#0a0e17');
+        if (tg.setBackgroundColor) tg.setBackgroundColor('#0a0e17');
         if (tg.disableVerticalSwipes) tg.disableVerticalSwipes();
       }
       await auth();
